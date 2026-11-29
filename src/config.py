@@ -38,8 +38,7 @@ class Config:
     translation_device: str = field(default_factory=get_default_device)
 
     # OCR
-    # En src/config.py
-ocr_model_id: str = 'microsoft/trocr-base-handwritten' # Más estable para texto manuscrito/manga
+    ocr_model_id: str = 'microsoft/trocr-base-handwritten'
     ocr_max_new_tokens: int = 2048
 
     # Salidas
