@@ -38,7 +38,8 @@ class Config:
     translation_device: str = field(default_factory=get_default_device)
 
     # OCR
-    ocr_model_id: str = 'jzhang533/PaddleOCR-VL-For-Manga'
+    # En src/config.py
+ocr_model_id: str = 'microsoft/trocr-base-handwritten' # Más estable para texto manuscrito/manga
     ocr_max_new_tokens: int = 2048
 
     # Salidas
